@@ -29,3 +29,4 @@ Hieronder zijn de werkafspraken die wij hebben gemaakt. Als je nog iets mist gee
 ## Samenwerkings stack
 ### Scrumbord | Repository | Documentatie
 - GitHub
+We proberen zoveel mogelijk op 1 platform te houden, zodat we uiteindelijk alle einddocumentatie op 1 plek hebben.
