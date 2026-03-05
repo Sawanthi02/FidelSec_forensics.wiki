@@ -1,1 +1,1 @@
-<img src="https://github.com/Sawanthi02/FidelSec_forensics/wiki/_Footer/_edit">
+<img src="https://github.com/Sawanthi02/FidelSec_forensics/blob/resources/fidelsec-white.svg">
