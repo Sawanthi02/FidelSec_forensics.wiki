@@ -1,4 +1,3 @@
-# Werkafspraken:
 Welkom bij de betere FidelSec groep. 
 
 Hieronder zijn de werkafspraken die wij hebben gemaakt. Als je nog iets mist geef het aan en voeg het toe.
