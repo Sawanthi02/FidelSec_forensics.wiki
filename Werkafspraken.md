@@ -25,3 +25,11 @@ Hieronder zijn de werkafspraken die wij hebben gemaakt. Als je nog iets mist gee
 ## Contact stakeholder
 - Voordat je email stuurt naar stakeholder laat het controleren door minimaal 1 ander persoon.(tenzij het spoed heeft)
   - Als er niemand beschikbaar is gooi het door chatgpt heen en controleer het 1 keer.
+
+## Samenwerkings stack
+### Scrum bord
+- GitHub
+### Code repository
+- GitHub
+### Documentatie
+- GitHub Wiki's
