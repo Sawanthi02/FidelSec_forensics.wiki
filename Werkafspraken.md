@@ -27,9 +27,5 @@ Hieronder zijn de werkafspraken die wij hebben gemaakt. Als je nog iets mist gee
   - Als er niemand beschikbaar is gooi het door chatgpt heen en controleer het 1 keer.
 
 ## Samenwerkings stack
-### Scrum bord
+### Scrumbord | Repository | Documentatie
 - GitHub
-### Code repository
-- GitHub
-### Documentatie
-- GitHub Wiki's
