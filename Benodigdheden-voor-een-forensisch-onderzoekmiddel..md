@@ -11,7 +11,8 @@ Om effectief data te verwerken zonder het origineel te beschadigen, heb je een s
 - Om juridisch/forensisch valide te werken, mag je de bronschijf nooit direct aan je PC koppelen.
 - Budget optie: Coolgear of WiebeTech USB WriteBlockers.
 - Software-matig: In Linux kun je schijven read-only mounten, maar dit is minder veilig dan een hardwarematige blocker.
-### Kabels & Adapters: Een set adapters voor verschillende interfaces: M.2 NVMe, SATA, IDE (voor oude schijven) en micro-USB/USB-C.
+### Kabels & Adapters: 
+- Een set adapters voor verschillende interfaces: M.2 NVMe, SATA, IDE (voor oude schijven) en micro-USB/USB-C.
 
 ## Software Stack (Open-Source & Gratis)
 Deze tools vormen het hart van het onderzoeksproject:
