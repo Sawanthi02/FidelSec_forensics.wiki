@@ -6,10 +6,9 @@ Dit is de wiki waar een duidelijk interview schema is om onze aannames te valide
 * Vragenschema voor de aannames
 
 ## Vragen schema forensische onderzoeker
-* Wie bent u?
 * Wat is uw functie of werk?
 * Heeft u wel eens een telefoon of oude harde schijven moeten uitlezen?
-** Voor welke reden heeft u dit moeten doen(Als we dit mogen vragen?
+** Voor welke reden heeft u dit moeten doen? (Als we dit mogen vragen?)
 * Gebruikt u wel eens tools om schijven/telefoons uit te lezen?
 ** Zo ja, welke er worden gebruikt.
 * Wat zijn de kosten die u maakt voor het onderzoeken van 1 telefoon/harde schijf en hoeveel werk staat hieraan gebonden?
