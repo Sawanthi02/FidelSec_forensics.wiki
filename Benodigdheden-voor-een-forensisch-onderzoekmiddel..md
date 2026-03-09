@@ -34,3 +34,6 @@ Deze tools vormen het hart van het onderzoeksproject:
 - Analyse: Laad het imagebestand in Autopsy.
 - Rapportage: Gebruik de ingebouwde rapportage-functies van Autopsy om je bevindingen (bijv. gevonden EXIF-data van foto's) te exporteren.
 
+## Product specificaties van andere bedrijven:
+- https://cellebrite.com/wp-content/uploads/2022/11/Solution_Overview_Cellebrite_UFED_LTR.pdf 
+- https://go.magnetforensics.com/2023_GRAYKEY_Product_Overview_Brief_EN
