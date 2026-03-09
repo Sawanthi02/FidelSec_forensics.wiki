@@ -3,7 +3,7 @@
 ## Hardware Specificaties (Het "Station")
 Om effectief data te verwerken zonder het origineel te beschadigen, heb je een specifieke configuratie nodig:
 
-<br>De "Host" PC:</br>
+### De "Host" PC:
 - CPU: Multicore processor (bijv. Ryzen 7/9) voor het indexeren van bestanden en het kraken van hashes.
 - RAM: Minimaal 32GB (forensische tools vreten geheugen bij het analyseren van databases).
 - Opslag: Gebruik drie aparte schijven: 1 voor je OS/Tools, 1 als "Temp/Cache" voor snelle verwerking, en 1 grote HDD/SSD voor de "Images" (de kopieën).
