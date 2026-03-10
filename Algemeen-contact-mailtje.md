@@ -14,5 +14,7 @@ Mocht u zelf, of iemand binnen uw netwerk, ons hier mogelijk meer over kunnen ve
 Alvast hartelijk dank voor uw tijd en overweging.
 
 Met vriendelijke groet,
+
 [Naam]
+
 Student Innovative Development – De Haagse Hogeschool
