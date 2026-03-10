@@ -1,13 +1,13 @@
-🔎 Oproep: Professionals in Digitale Forensiek & Cybersecurity
+🔎 Oproep: Professionals in Digitale Forensisch & Cybersecurity
 
-Wij zijn een projectgroep van de opleiding Innovative Development aan De Haagse Hogeschool en werken momenteel samen met Fidelsec aan een onderzoeksproject.
+Wij zijn een projectgroep van de opleiding Innovative Development aan De Haagse Hogeschool en werken momenteel samen met FidelSec aan een onderzoeksproject.
 
 Binnen dit project onderzoeken wij de mogelijkheden voor een toegankelijker en betaalbaarder alternatief voor digitale forensische onderzoeksoplossingen. Denk hierbij aan tooling waarmee organisaties zelfstandig apparaten kunnen uitlezen of data veilig kunnen analyseren bij bijvoorbeeld interne datalekken of beveiligingsincidenten.
 
 Momenteel bevinden wij ons in de onderzoeksfase en willen wij graag in gesprek met professionals die ervaring hebben met:
 
 - Digitale forensische onderzoeken
-- Incident response
+- Incident response waarbij devices uitgelezen moeten worden
 - Cybersecurity binnen organisaties
 - Technische recherche / digitale opsporing
 - Security binnen bedrijfsomgevingen
