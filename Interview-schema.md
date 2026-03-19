@@ -1,5 +1,5 @@
 # Interview schema
-Dit is de wiki waar een duidelijk interview schema is om onze aannames te valideren en weer te weten te komen over een forensische onderzoeker. Deze kunnen later altijd bewerkt worden als dat nodig is.
+Dit is de wiki waar een duidelijk interview schema is om onze aannames te valideren en meer te weten te komen over een forensische onderzoeker. Deze kunnen later altijd bewerkt worden als dat nodig is.
 
 ## Inhoud
 * Vragenschema voor de forensische onderzoeker
