@@ -41,7 +41,7 @@
 
 
 Week | Deliverables / Kanalen | Hoofddoel | Verdeling
--- | -- | --
+-- | -- | -- | -- 
 1 | LinkedIn post (probleem), infographic | Bewustwording | Iedereen
 2 | LinkedIn post (oplossing) | Belangstelling | Stephan en Thijmen
 3 | Demo-video (YouTube/LinkedIn), posterontwerp | Betrokkenheid | Yuri en Sawanthi
