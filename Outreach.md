@@ -16,7 +16,7 @@
 
 * LinkedIn post
 
-## Vereisten: Probleemstelling, doelstelling en oplossing presenteren. Wie eraan meewerken (connecties). Vooruitzicht? 
+### Vereisten: Probleemstelling, doelstelling en oplossing presenteren. Wie eraan meewerken (connecties). Vooruitzicht? 
 
 * Infographic 
 
@@ -40,56 +40,3 @@ Kanalen
 
 * LinkedIn 
 * Youtube 
-
- 
-
-Planning 
-
-Sprint 
-
-Deliverable 
-
-Kanaal 
-
-Verantwoordelijke 
-
-Sprint 2 of 3 (Afhankelijk van Alwin) 
-
-Infographic 
-
-LinkedIn 
-
-Oliver & Zoë 
-
-Sprint 2 of 3  
-
-LinkedIn post 
-
-LinkedIn 
-
-Zoë 
-
-Sprint 3 of 4 
-
-Poster 
-
-LinkedIn 
-
-(Nog te bepalen) 
-
-Sprint 4 
-
-Demo-video 
-
-Youtube 
-
-(Nog te bepalen) 
-
-Sprint 5 
-
-Expo-stand 
-
-Op locatie 
-
-Allen 
-
