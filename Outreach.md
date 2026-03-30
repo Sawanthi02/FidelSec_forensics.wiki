@@ -42,7 +42,7 @@
 
 Week | Deliverables / Kanalen | Hoofddoel
 -- | -- | --
-1 | LinkedIn post (probleem), concept infographic | Bewustwording
-2 | LinkedIn post (oplossing), infographic definitief | Belangstelling
+1 | LinkedIn post (probleem), infographic | Bewustwording
+2 | LinkedIn post (oplossing) | Belangstelling
 3 | Demo-video (YouTube/LinkedIn), posterontwerp | Betrokkenheid
 4 | Pitch + expo-stand + LinkedIn update | Presentatie & verbinding
