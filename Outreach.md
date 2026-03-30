@@ -1,38 +1,38 @@
-# Outreach plan 
+## Outreach plan 
 
-## Doelgroep 
+### Doelgroep 
 
-### Paardeigenaren en paardenstaleigenaren. 
+#### Paardeigenaren en paardenstaleigenaren. 
 
-## Doelstelling 
+### Doelstelling 
 
-### Wij willen onze oplossing presenteren aan de doelgroep om meer enthousiasme te creëren rondom ons systeem dat helpt bij het eerlijk verdelen van voer binnen paardenstallen. 
+#### Wij willen onze oplossing presenteren aan de doelgroep om meer enthousiasme te creëren rondom ons systeem dat helpt bij het eerlijk verdelen van voer binnen paardenstallen. 
 
-## Kernboodschap 
+### Kernboodschap 
 
-# Kanalen & formats 
+## Kanalen & formats 
 
-## Deliverables 
+### Deliverables 
 
-* LinkedIn post
+#* LinkedIn post
 
 ## Vereisten: Probleemstelling, doelstelling en oplossing presenteren. Wie eraan meewerken (connecties). Vooruitzicht? 
 
-* Infographic 
+#* Infographic 
 
-## Vereisten: Simpel en creatieve uitstraling. Probleemstelling, doelstelling en oplossing. 
+### Vereisten: Simpel en creatieve uitstraling. Probleemstelling, doelstelling en oplossing. 
 
 * Demo-video 
 
-## Vereisten: Probleemstelling, doelstelling en oplossing. Laten zien hoe de oplossing werkt (prototype). Verwijzing naar de expo.  
+### Vereisten: Probleemstelling, doelstelling en oplossing. Laten zien hoe de oplossing werkt (prototype). Verwijzing naar de expo.  
 
 * Poster 
 
-## Vereisten: Simpel en creatieve uitstraling. Probleemstelling, doelstelling en oplossing. 
+### Vereisten: Simpel en creatieve uitstraling. Probleemstelling, doelstelling en oplossing. 
 
 * Pitch 
 
-## Vereisten: Probleemstelling, doelstelling en oplossing. 
+### Vereisten: Probleemstelling, doelstelling en oplossing. 
 
 * Expo-stand 
 
