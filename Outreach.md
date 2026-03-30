@@ -8,7 +8,7 @@
 
 #### Wij willen onze oplossing presenteren aan de doelgroep om meer enthousiasme te creëren rondom ons systeem dat helpt bij het eerlijk verdelen van voer binnen paardenstallen. 
 
-### Kernboodschap 
+
 
 ## Kanalen & formats 
 
