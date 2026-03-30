@@ -2,7 +2,7 @@
 
 ### Doelgroep 
 
-#### Paardeigenaren en paardenstaleigenaren. 
+#### FidelSec/ Security professionals
 
 ### Doelstelling 
 
