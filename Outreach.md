@@ -14,11 +14,11 @@
 
 ### Deliverables 
 
-#* LinkedIn post
+* LinkedIn post
 
 ## Vereisten: Probleemstelling, doelstelling en oplossing presenteren. Wie eraan meewerken (connecties). Vooruitzicht? 
 
-#* Infographic 
+* Infographic 
 
 ### Vereisten: Simpel en creatieve uitstraling. Probleemstelling, doelstelling en oplossing. 
 
