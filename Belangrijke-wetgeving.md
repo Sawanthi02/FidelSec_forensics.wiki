@@ -27,14 +27,6 @@
 - ISO/IEC 27043
   - Algemene forensische onderzoek principes
 
-## Andere relevante frameworks / standaarden
-- NIST - Digital Forensics Guidelines
-  - Vooral: NIST SP 800-86 (Guide to Integrating Forensic Techniques)
-- ENISA
-  - Publiceert rapporten over incident response & forensics
-- SANS Institute
-  - Praktische forensics guides
-
 ## Aanvullende / nieuwe regelgeving
 - Digital Services Act (DSA)
   - Platforms moeten data beschikbaar houden voor onderzoek
