@@ -12,8 +12,6 @@
   - Specifiek voor communicatiegegevens (logs, metadata, etc.)
 
 ## Nederlandse Wetgeving
-- Wet politiegegevens (Wpg)
-  - Gebruik van data bij opsporing
 - Wet justitiële en strafvorderlijke gegevens (Wjsg)
   - Regels rondom strafrechtelijke gegevens
 
