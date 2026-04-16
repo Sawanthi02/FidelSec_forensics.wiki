@@ -1,3 +1,32 @@
+## 16-04-2026
+### Wat ging goed:
+- Stepping Stones optijd af
+- 2 groepen goed samengewerkt
+- Communicatie 
+- Sfeer / Teambuilding
+- Valideren bij Arianne
+- Goed reageren op feedback
+
+### Wat kan beter:
+- Box vaker meenemen(Stephan niet vergeetachtig zijn)
+- Koffiepas niet achterlaten
+- Oscar meer meenemen
+- Meer locked in in de middag(Stephan optijd in de ochtend)
+
+### Waar moeten we op letten:
+- Koffiepas letten
+- Optijd de hardware bestellen
+- Budget bewaken/bijhouden
+- Stepping Stones verdeling
+- 2 Weken / 5 dagen sprint
+- Uitstelgedrag
+
+### Acties:
+- FidelSec reminders sturen van de sprint reviews
+- Stephan nooit alleen koffie halen
+- Budget bespreken met Muhammed
+- 
+
 ***
 ## 31-03-2026
 ### Wat ging goed:
